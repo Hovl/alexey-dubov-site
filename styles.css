@@ -463,7 +463,7 @@ div.portfolio-card:hover { transform: none; box-shadow: none; border-color: var(
 /* writing item, featured (entry with cover image + summary) */
 .writing-item--featured { align-items: center; gap: 1.25rem; }
 .writing-item--featured .writing-thumb {
-  width: 180px; aspect-ratio: 16 / 9; object-fit: cover;
+  width: 180px; height: auto; aspect-ratio: 16 / 9; object-fit: cover;
   border-radius: 8px; flex-shrink: 0;
 }
 .writing-item--featured .writing-body { flex: 1; min-width: 0; }
