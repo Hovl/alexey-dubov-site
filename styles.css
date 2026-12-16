@@ -460,6 +460,23 @@ div.portfolio-card:hover { transform: none; box-shadow: none; border-color: var(
 }
 .writing-item:hover .arrow { transform: translateX(4px); }
 
+/* writing item, featured (entry with cover image + summary) */
+.writing-item--featured { align-items: center; gap: 1.25rem; }
+.writing-item--featured .writing-thumb {
+  width: 180px; aspect-ratio: 16 / 9; object-fit: cover;
+  border-radius: 8px; flex-shrink: 0;
+}
+.writing-item--featured .writing-body { flex: 1; min-width: 0; }
+.writing-item--featured .writing-summary {
+  margin: 0.35rem 0 0.6rem; color: var(--text-muted);
+  font-size: 0.85rem; line-height: 1.5;
+}
+.writing-item--featured .writing-meta { margin-left: 0; }
+.writing-item--featured .author,
+.writing-item--featured .publine {
+  color: var(--text-muted); font-size: 0.8rem; white-space: nowrap;
+}
+
 /* media grid */
 .media-grid {
   display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -676,6 +693,7 @@ html.js [data-reveal].revealed { opacity: 1; transform: none; }
   .hero { padding: 6rem 1.5rem 4rem; }
   .hero-creds { gap: 1.5rem; }
   .writing-item { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+  .writing-item--featured .writing-thumb { width: 100%; }
   .writing-meta { margin-left: 0; }
   .hero-secondary-cta { display: block; margin-left: 0; margin-top: 1rem; }
   .portfolio-grid { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
