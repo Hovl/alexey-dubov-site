@@ -204,13 +204,6 @@ nav.scrolled { box-shadow: 0 8px 30px rgba(0, 0, 0, 0.22); }
   transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
 }
 .hero-cta:hover { transform: translateY(-3px); box-shadow: 0 14px 34px rgba(15, 20, 45, 0.35); }
-.hero-secondary-cta {
-  display: inline-block; color: rgba(255,255,255,0.5); text-decoration: none;
-  font-size: 0.8rem; margin-left: 1.5rem;
-  border-bottom: 1px solid rgba(255,255,255,0.15); padding-bottom: 2px;
-  transition: color 0.2s, border-color 0.2s;
-}
-.hero-secondary-cta:hover { color: var(--white); border-color: var(--white); }
 
 /* ---------- sections ---------- */
 section { padding: clamp(5rem, 9vw, 6.5rem) 2rem; }
@@ -679,6 +672,20 @@ html.js [data-reveal].revealed { opacity: 1; transform: none; }
   html.js [data-reveal] { opacity: 1; transform: none; }
 }
 
+/* ---------- print ---------- */
+@media print {
+  nav, .scroll-progress, .back-to-top, .nav-toggle, .theme-toggle, .skip-link { display: none !important; }
+  body { background: #fff; color: #000; }
+  section { padding: 1.5rem 0; }
+  .hero { min-height: auto; background: #fff; padding: 1rem 0; }
+  .hero h1, .hero-subtitle, .hero-cred .label { color: var(--dark-navy); }
+  .hero-cred .num { color: var(--primary-blue); }
+  .venture-card, .standard-card { background: #fff; color: var(--dark-navy); border: 1px solid #ddd; }
+  .venture-card .role { color: #b45309; }
+  .venture-logo { filter: none; }
+  a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.75em; }
+}
+
 /* ---------- responsive ---------- */
 @media (max-width: 900px) {
   .nav-toggle { display: inline-flex; }
@@ -704,7 +711,6 @@ html.js [data-reveal].revealed { opacity: 1; transform: none; }
   .writing-item { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
   .writing-item--featured .writing-thumb { width: 100%; }
   .writing-meta { margin-left: 0; }
-  .hero-secondary-cta { display: block; margin-left: 0; margin-top: 1rem; }
   .portfolio-grid { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
 }
 /* small phones (e.g. 390px) */
