@@ -1,0 +1,50 @@
+# Alexey Dubov (dubov.us)
+
+> Personal website of Alexey Dubov: 6x startup founder with 2 exits, Managing Partner at BuildTech Ventures. He builds frontier technology companies in construction tech, robotics, and advanced materials, from concept to the first proof. The site is a single page covering his pattern, how he thinks, what he is looking for, his ventures, BuildTech Ventures portfolio investments, proof (standards, writing, press, video), and contact points.
+
+Base URL: https://dubov.us/
+
+The page is fully static HTML and reads cleanly top to bottom. Key sections and their anchors: `#pattern` (The Pattern), `#principles` (How I Think), `#looking-for` (Working Together), `#ventures` (Companies I've built), `#portfolio` (Key investments), `#proof` (Standards, writing & media), `#contact`. Subsection anchors inside Proof: `#standards`, `#writing`, `#press`, `#video`.
+
+## Ventures
+
+- Mighty Buildings: 3D printing, advanced materials, and robotic automation for construction. Co-Founder, CIO/COO, 2017-2025. First UL-listed 3D-printed building elements in the world. $185M+ raised, 60+ buildings delivered, 20+ patents and inventions. Co-authored UL3401 and ISO/ASTM 52939. YC W18.
+- [BuildTech Ventures](https://www.buildtech.vc): Silicon Valley investment group backing ConTech, RealTech, energy, and robotics companies, Pre-Seed through Series A. Managing Partner, 2021-present.
+- [BuildTech Launchpad](https://www.buildtech.vc): US market growth accelerator for construction tech startups from Europe, the UK, and beyond. Founder, 2025-present.
+- [Echoes of Future Matter](https://www.echofuturematter.com): Cultural research laboratory at the intersection of architecture, design, and emerging technologies. Co-Founder (with Andrei Hakhovich), 2025-present.
+- Glance Clock: smart wall clock, Singapore, 3,000+ units shipped, acquired by NeXtime. Co-Founder/COO, 2016-2020.
+- SVET: health-friendly LED light bulb, Germany and Singapore. Founder/CEO, 2016-2017.
+- Trinity Retail Solutions: digital content distribution kiosks, Moscow and Germany, Gamescom 2009. Co-Founder/CEO, 2005-2012.
+- RuJack: hardware technology venture, acquired by LG Electronics. Co-Founder/CTO.
+
+## Portfolio (through BuildTech Ventures)
+
+Rembrain (Physical AI for assembly lines), HyWatts (Power-Plant-in-a-Box energy), Bundle Solutions (construction materials marketplace), PermitFlow (construction permitting software), Higharc (homebuilding cloud), Arx City (construction data insights), Tangible Materials (CO2-reduction materials), Kite Compliance (AI compliance navigation for prefab; Alexey serves as independent director), The Lithium Company (battery restoration; advisor), Arn Autonomy, formerly Spacer Robotics (AI robots for construction machinery; advisor and investor), ResVR (virtual showhomes; investor), Matterhaul (AI ERP for building materials distributors; investor and advisor). Exited: Beam Finance (acquired by CompanyCam, 2026), Wreno (acquired by Doorvest, 2025), Your Food Robotics / Bowlton (asset sale, 2023), HyPoint (acquired by ZeroAvia, 2022).
+
+## Writing
+
+- [Sell the Wall, Not the Robot](https://www.linkedin.com/pulse/sell-wall-robot-alexey-dubov-djlnc/): Construction robots sell when the work is priced per square meter of finished wall: $2.2 to $3.2 with a facade robot against $21.7 by hand. LinkedIn Pulse, Dec 16, 2026.
+- [Pricing the gap in AEC](https://www.linkedin.com/pulse/pricing-gap-aec-alexey-dubov-v0ibc): LinkedIn, Dec 8, 2026.
+- [How I Evaluate Robotics Companies](https://www.linkedin.com/pulse/how-i-evaluate-robotics-companies-alexey-dubov-omhic): LinkedIn, Oct 29, 2026.
+- [Patent the Business, Not the Engineering](https://www.linkedin.com/pulse/patent-business-engineering-alexey-dubov-mg9zc): LinkedIn, Oct 27, 2026.
+- [I Wanted to Argue for Microfactories. I Picked Gigafactories.](https://www.linkedin.com/pulse/i-wanted-argue-microfactories-picked-gigafactories-alexey-dubov-0mp1c): LinkedIn, Oct 5, 2026.
+- [Why AI Coding Tools Will Fix the Grid Before They Touch a Job Site](https://www.linkedin.com/pulse/why-ai-coding-tools-fix-grid-before-touch-job-site-alexey-dubov-hq62c): LinkedIn, Aug 26, 2026.
+- [The Fourth Constraint](https://www.linkedin.com/pulse/fourth-constraint-why-data-center-risk-now-shows-up-stock-dubov-dlhie): LinkedIn, Aug 19, 2026.
+- [AI Infrastructure Has a Quality Control Problem Nobody's Pricing In](https://www.linkedin.com/pulse/ai-infrastructure-has-quality-control-problem-nobodys-alexey-dubov-gc23c): LinkedIn, Aug 6, 2026.
+- [The Missing Layer in Teleoperation: Cognitive State Awareness](https://www.linkedin.com/pulse/missing-layer-teleoperation-cognitive-state-awareness-alexey-dubov-zasuc): LinkedIn, Jun 30, 2026.
+- [The Robot in the Room](https://www.linkedin.com/pulse/robot-room-why-dexterity-price-real-barrier-automating-alexey-dubov-el9kc): LinkedIn, Jun 22, 2026.
+- [The Permitting Bottleneck Is the Real AI Infrastructure Problem](https://www.linkedin.com/pulse/permitting-bottleneck-real-ai-infrastructure-problem-alexey-dubov-9qt0c): LinkedIn, May 12, 2026.
+- [The Air Quality Flywheel](https://www.linkedin.com/pulse/air-quality-flywheel-alexey-dubov-ioi7c): LinkedIn, May 4, 2026.
+- [From Pilot to Scale: Lessons from BuildTech VC and Plug and Play](https://www.buildtech.vc/post/from-pilot-to-scale-lessons-from-buildtech-vc-and-plug-and-play): BuildTech VC, Jun 16, 2025.
+- [Echoes of Future Matter: Designing Toward What's Next](https://www.buildtech.vc/post/echoes-of-future-matter-designing-toward-whats-next): BuildTech VC, Jun 13, 2025.
+- [16 Essential Factors When Setting Up a Predictive Maintenance Plan](https://www.forbes.com/councils/forbestechcouncil/2023/02/10/16-essential-factors-to-consider-when-setting-up-a-predictive-maintenance-plan/): Forbes, Feb 10, 2023.
+- [15 Tech Features That Could Become Standard Fixtures In New Home Construction](https://www.forbes.com/councils/forbestechcouncil/2023/01/26/15-tech-features-that-could-become-standard-fixtures-in-new-home-construction/): Forbes, Jan 26, 2023.
+- [Construction Tech - A Tough Nut to Crack](https://www.forbes.com/councils/forbestechcouncil/2022/12/29/construction-tech-a-tough-nut-to-crack/): Forbes, Dec 29, 2022.
+- [16 Tech Leaders' Tips For Managing The Day-To-Day Work Grind](https://www.forbes.com/councils/forbestechcouncil/2022/12/06/16-tech-leaders-tips-for-managing-the-day-to-day-work-grind/): Forbes, Dec 6, 2022.
+- [Writing feed (RSS)](https://dubov.us/feed.xml): complete feed of all writing entries.
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/alekseydubov)
+- [BuildTech Ventures](https://www.buildtech.vc)
+- [Echoes of Future Matter](https://www.echofuturematter.com)

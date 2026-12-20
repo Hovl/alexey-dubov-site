@@ -103,7 +103,9 @@
       var chip = e.target.closest('.filter-chip');
       if (!chip) return;
       bar.querySelectorAll('.filter-chip').forEach(function (c) {
-        c.classList.toggle('active', c === chip);
+        var isActive = c === chip;
+        c.classList.toggle('active', isActive);
+        c.setAttribute('aria-pressed', isActive ? 'true' : 'false');
       });
       var value = chip.getAttribute('data-value');
       items.forEach(function (item) {
@@ -130,7 +132,10 @@
         if (activeMap[s.id] && !current) current = s.id;
       });
       navAnchors.forEach(function (a) {
-        a.classList.toggle('active', !!current && a.getAttribute('href') === '#' + current);
+        var isCurrent = !!current && a.getAttribute('href') === '#' + current;
+        a.classList.toggle('active', isCurrent);
+        if (isCurrent) a.setAttribute('aria-current', 'true');
+        else a.removeAttribute('aria-current');
       });
     }, { rootMargin: '-40% 0px -55% 0px' });
     sections.forEach(function (s) { navIo.observe(s); });
