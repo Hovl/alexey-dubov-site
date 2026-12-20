@@ -707,3 +707,23 @@ html.js [data-reveal].revealed { opacity: 1; transform: none; }
   .hero-secondary-cta { display: block; margin-left: 0; margin-top: 1rem; }
   .portfolio-grid { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
 }
+/* small phones (e.g. 390px) */
+@media (max-width: 480px) {
+  section { padding: 3.5rem 1.25rem; }
+  .hero { padding: 5.5rem 1.25rem 3.5rem; }
+  .hero-creds {
+    display: grid; grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem 0.75rem;
+  }
+  .hero-cred { padding: 0.5rem 0.25rem; }
+  .hero-cred .num { font-size: 1.6rem; }
+  .hero-cta { width: 100%; text-align: center; }
+  .mid-cta { padding: 3.25rem 1.25rem; }
+  .nav-links a { padding: 0.9rem 0; font-size: 0.9rem; }
+  .filter-bar { gap: 0.5rem; }
+  .filter-chip { padding: 0.55rem 1.05rem; }
+  .writing-item { padding: 1.25rem 1.5rem; }
+  .contact-links { flex-direction: column; align-items: stretch; }
+  .contact-link { justify-content: center; }
+  .back-to-top { right: 1rem; bottom: 1rem; }
+}
