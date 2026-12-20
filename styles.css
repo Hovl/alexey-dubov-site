@@ -213,7 +213,7 @@ nav.scrolled { box-shadow: 0 8px 30px rgba(0, 0, 0, 0.22); }
 .hero-secondary-cta:hover { color: var(--white); border-color: var(--white); }
 
 /* ---------- sections ---------- */
-section { padding: 6rem 2rem; }
+section { padding: clamp(5rem, 9vw, 6.5rem) 2rem; }
 .section-label {
   display: inline-block; color: var(--accent-orange);
   font-size: 0.8rem; font-weight: 700; letter-spacing: 0.13rem;
@@ -394,7 +394,7 @@ div.portfolio-card:hover { transform: none; box-shadow: none; border-color: var(
 
 /* ---------- proof section ---------- */
 .proof-section { background: var(--bg); }
-.proof-subsection { margin-bottom: 3rem; }
+.proof-subsection { margin-bottom: 3.5rem; }
 .proof-subsection:last-child { margin-bottom: 0; }
 .proof-subsection h3 {
   font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.3rem;
@@ -405,7 +405,7 @@ div.portfolio-card:hover { transform: none; box-shadow: none; border-color: var(
 /* standards */
 .standards-grid {
   display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 1.5rem;
+  gap: 2rem;
 }
 .standard-card {
   background: var(--surface-dark); border: 1px solid rgba(255, 255, 255, 0.06);
@@ -576,7 +576,7 @@ div.portfolio-card:hover { transform: none; box-shadow: none; border-color: var(
 .focus-card p { color: var(--text-muted); font-size: 0.95rem; line-height: 1.7; }
 
 /* badges */
-.about-badges { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.5rem; }
+.about-badges { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 2rem; }
 .badge {
   display: inline-block; background: var(--chip-bg); color: var(--primary-blue);
   font-size: 0.75rem; font-weight: 600; padding: 0.35rem 0.9rem; border-radius: 50px;
@@ -616,6 +616,7 @@ div.portfolio-card:hover { transform: none; box-shadow: none; border-color: var(
 
 /* contact */
 .contact { background: var(--bg); text-align: center; padding: 6rem 2rem; }
+.contact .section-desc { margin: 0 auto; }
 .contact-links {
   display: flex; gap: 1.5rem; justify-content: center;
   margin-top: 2rem; flex-wrap: wrap;
