@@ -335,14 +335,14 @@ section { padding: 6rem 2rem; }
   background: #fff; border-radius: 6px; padding: 4px 8px;
 }
 [data-theme="dark"] .portfolio-logo--on-dark { background: transparent; padding: 0; }
-.portfolio-card h4 {
+.portfolio-card h3, .portfolio-card h4 {
   font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700;
   font-size: 1.1rem; color: var(--heading); margin-bottom: 0.3rem;
 }
 .portfolio-card-head {
   display: flex; align-items: flex-start; gap: 0.6rem;
 }
-.portfolio-card-head h4 { margin-bottom: 0.3rem; flex: 1 1 0; min-width: 0; }
+.portfolio-card-head h3, .portfolio-card-head h4 { margin-bottom: 0.3rem; flex: 1 1 0; min-width: 0; }
 .portfolio-card-head .portfolio-badge { margin-left: auto; flex-shrink: 0; }
 .portfolio-subhead {
   font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.3rem;
