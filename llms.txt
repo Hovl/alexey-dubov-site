@@ -47,5 +47,6 @@ Rembrain (Physical AI for assembly lines), HyWatts (Power-Plant-in-a-Box energy)
 ## Profiles
 
 - [LinkedIn](https://www.linkedin.com/in/alekseydubov)
+- [X (@AlexeiDubov)](https://x.com/AlexeiDubov)
 - [BuildTech Ventures](https://www.buildtech.vc)
 - [Echoes of Future Matter](https://www.echofuturematter.com)
