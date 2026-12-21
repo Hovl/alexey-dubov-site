@@ -23,7 +23,7 @@ Rembrain (Physical AI for assembly lines), HyWatts (Power-Plant-in-a-Box energy)
 
 ## Writing
 
-- [The Queue Is the Asset](https://www.linkedin.com/pulse/queue-asset-alexey-dubov-i21ac/): Equipment queues and local zoning votes decide who breaks ground in 2027: GE Vernova's gas power commitments hit 122 GW by September 2026 while local opposition slowed 148 US data center projects across Q1 to Q3. LinkedIn Pulse, Dec 21, 2026.
+- [The Queue Is the Asset](https://www.linkedin.com/pulse/queue-asset-alexey-dubov-i21ac/): Equipment queues and local zoning votes decide who breaks ground in 2027: GE Vernova's gas power commitments hit 122 GW by September 2026 while local opposition slowed 148 US data center projects across Q1 to Q3. LinkedIn Pulse, Dec 21, 2026. Also published as an [X Article](https://x.com/AlexeiDubov/status/2135138282501705921).
 - [Sell the Wall, Not the Robot](https://www.linkedin.com/pulse/sell-wall-robot-alexey-dubov-djlnc/): Construction robots sell when the work is priced per square meter of finished wall: $2.2 to $3.2 with a facade robot against $21.7 by hand. LinkedIn Pulse, Dec 16, 2026.
 - [Pricing the gap in AEC](https://www.linkedin.com/pulse/pricing-gap-aec-alexey-dubov-v0ibc): LinkedIn, Dec 8, 2026.
 - [How I Evaluate Robotics Companies](https://www.linkedin.com/pulse/how-i-evaluate-robotics-companies-alexey-dubov-omhic): LinkedIn, Oct 29, 2026.
