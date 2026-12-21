@@ -24,13 +24,13 @@ Rembrain (Physical AI for assembly lines), HyWatts (Power-Plant-in-a-Box energy)
 ## Writing
 
 - [The Queue Is the Asset](https://www.linkedin.com/pulse/queue-asset-alexey-dubov-i21ac/): Equipment queues and local zoning votes decide who breaks ground in 2027: GE Vernova's gas power commitments hit 122 GW by September 2026 while local opposition slowed 148 US data center projects across Q1 to Q3. LinkedIn Pulse, Dec 21, 2026. Also published as an [X Article](https://x.com/AlexeiDubov/status/2135138282501705921).
-- [Sell the Wall, Not the Robot](https://www.linkedin.com/pulse/sell-wall-robot-alexey-dubov-djlnc/): Construction robots sell when the work is priced per square meter of finished wall: $2.2 to $3.2 with a facade robot against $21.7 by hand. LinkedIn Pulse, Dec 16, 2026.
-- [Pricing the gap in AEC](https://www.linkedin.com/pulse/pricing-gap-aec-alexey-dubov-v0ibc): LinkedIn, Dec 8, 2026.
-- [How I Evaluate Robotics Companies](https://www.linkedin.com/pulse/how-i-evaluate-robotics-companies-alexey-dubov-omhic): LinkedIn, Oct 29, 2026.
-- [Patent the Business, Not the Engineering](https://www.linkedin.com/pulse/patent-business-engineering-alexey-dubov-mg9zc): LinkedIn, Oct 27, 2026.
-- [I Wanted to Argue for Microfactories. I Picked Gigafactories.](https://www.linkedin.com/pulse/i-wanted-argue-microfactories-picked-gigafactories-alexey-dubov-0mp1c): LinkedIn, Oct 5, 2026.
+- [Sell the Wall, Not the Robot](https://www.linkedin.com/pulse/sell-wall-robot-alexey-dubov-djlnc/): Construction robots sell when the work is priced per square meter of finished wall: $2.2 to $3.2 with a facade robot against $21.7 by hand. LinkedIn Pulse, Dec 16, 2026. Also published as an [X Article](https://x.com/AlexeiDubov/status/2133293367404691858).
+- [Pricing the gap in AEC](https://www.linkedin.com/pulse/pricing-gap-aec-alexey-dubov-v0ibc): LinkedIn, Dec 8, 2026. Also published as an [X Article](https://x.com/AlexeiDubov/status/2130416799246352613).
+- [How I Evaluate Robotics Companies](https://www.linkedin.com/pulse/how-i-evaluate-robotics-companies-alexey-dubov-omhic): LinkedIn, Oct 29, 2026. Also published as an [X Article](https://x.com/AlexeiDubov/status/2115828698699944393).
+- [Patent the Business, Not the Engineering](https://www.linkedin.com/pulse/patent-business-engineering-alexey-dubov-mg9zc): LinkedIn, Oct 27, 2026. Also published as an [X Article](https://x.com/AlexeiDubov/status/2115181655111635413).
+- [I Wanted to Argue for Microfactories. I Picked Gigafactories.](https://www.linkedin.com/pulse/i-wanted-argue-microfactories-picked-gigafactories-alexey-dubov-0mp1c): LinkedIn, Oct 5, 2026. Also published as an [X Article](https://x.com/AlexeiDubov/status/2107195207825637544).
 - [Why AI Coding Tools Will Fix the Grid Before They Touch a Job Site](https://www.linkedin.com/pulse/why-ai-coding-tools-fix-grid-before-touch-job-site-alexey-dubov-hq62c): LinkedIn, Aug 26, 2026.
-- [The Fourth Constraint](https://www.linkedin.com/pulse/fourth-constraint-why-data-center-risk-now-shows-up-stock-dubov-dlhie): LinkedIn, Aug 19, 2026.
+- [The Fourth Constraint](https://www.linkedin.com/pulse/fourth-constraint-why-data-center-risk-now-shows-up-stock-dubov-dlhie): LinkedIn, Aug 19, 2026. Also published as an [X Article](https://x.com/AlexeiDubov/status/2089933921312248185).
 - [AI Infrastructure Has a Quality Control Problem Nobody's Pricing In](https://www.linkedin.com/pulse/ai-infrastructure-has-quality-control-problem-nobodys-alexey-dubov-gc23c): LinkedIn, Aug 6, 2026.
 - [The Missing Layer in Teleoperation: Cognitive State Awareness](https://www.linkedin.com/pulse/missing-layer-teleoperation-cognitive-state-awareness-alexey-dubov-zasuc): LinkedIn, Jun 30, 2026.
 - [The Robot in the Room](https://www.linkedin.com/pulse/robot-room-why-dexterity-price-real-barrier-automating-alexey-dubov-el9kc): LinkedIn, Jun 22, 2026.

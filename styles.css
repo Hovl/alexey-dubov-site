@@ -450,7 +450,21 @@ div.portfolio-card:hover { transform: none; box-shadow: none; border-color: var(
   background: var(--chip-bg); color: var(--primary-blue);
   font-size: 0.7rem; font-weight: 600; padding: 0.15rem 0.5rem; border-radius: 4px;
 }
-[data-theme="dark"] .writing-item .source { color: #a5a9ff; }
+.writing-item .source-link {
+  background: var(--chip-bg); color: var(--primary-blue);
+  font-size: 0.72rem; font-weight: 600; padding: 0.2rem 0.55rem; border-radius: 4px;
+  text-decoration: none; white-space: nowrap; display: inline-flex; align-items: center; gap: 0.2rem;
+  transition: background 0.2s, color 0.2s;
+}
+.writing-item .source-link .arrow { font-size: 0.85rem; color: inherit; }
+.writing-item .source-link:hover { background: var(--primary-blue); color: var(--white); text-decoration: none; }
+.writing-item .writing-title-link { color: inherit; text-decoration: none; }
+.writing-item .writing-title-link:hover { color: var(--primary-blue); }
+.writing-item--dual .writing-meta { flex-wrap: wrap; gap: 0.45rem 0.6rem; }
+[data-theme="dark"] .writing-item .source,
+[data-theme="dark"] .writing-item .source-link,
+[data-theme="dark"] .writing-item .writing-title-link:hover { color: #a5a9ff; }
+[data-theme="dark"] .writing-item .source-link:hover { background: #a5a9ff; color: var(--dark-navy); }
 .writing-item .date { color: var(--text-muted); font-size: 0.8rem; white-space: nowrap; }
 .writing-item .arrow {
   color: var(--primary-blue); font-size: 1.2rem;
