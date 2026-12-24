@@ -220,7 +220,7 @@
       .then(function (r) { return r.json().then(function (j) { return { s: r.status, j: j }; }); })
       .then(function (o) {
         if (o.j && o.j.ok) {
-          say('You’re on the list. Thank you! I just sent you a short note by email.', true);
+          say('You’re on the list, thank you.', true);
           form.reset();
           clearErrors();
           if (window.turnstile && window.turnstile.reset) window.turnstile.reset();
