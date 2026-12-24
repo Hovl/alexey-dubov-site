@@ -141,3 +141,61 @@
     sections.forEach(function (s) { navIo.observe(s); });
   }
 })();
+
+/* ---------- newsletter (subscribe) ---------- */
+(function () {
+  var form = document.getElementById('subscribe-form');
+  if (!form) return;
+  var msg = document.getElementById('subscribe-msg');
+  var btn = form.querySelector('.nf-submit');
+  var ENDPOINT = 'https://dubov-us-subscribe.alexey-a63.workers.dev/subscribe';
+
+  function say(text, ok) {
+    if (!msg) return;
+    msg.textContent = text;
+    msg.className = 'form-msg ' + (ok ? 'ok' : 'err');
+  }
+  function validEmail(v) { return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v); }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var email = (form.email.value || '').trim();
+    var first = (form.first_name.value || '').trim();
+    var consent = form.consent.checked;
+    var hp = form.website.value;
+    var tsEl = form.querySelector('[name="cf-turnstile-response"]');
+    var token = tsEl ? tsEl.value : '';
+
+    if (!validEmail(email)) { say('Please enter a valid email address.', false); return; }
+    if (!consent) { say('Please tick the consent box.', false); return; }
+    if (!token) { say('Please complete the quick check above.', false); return; }
+
+    btn.disabled = true;
+    say('Subscribing…', true);
+    fetch(ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: email, first_name: first, consent: consent, website: hp, 'cf-turnstile-response': token })
+    })
+      .then(function (r) { return r.json().then(function (j) { return { s: r.status, j: j }; }); })
+      .then(function (o) {
+        if (o.j && o.j.ok) {
+          say('You’re on the list — thank you!', true);
+          form.reset();
+          if (window.turnstile && window.turnstile.reset) window.turnstile.reset();
+        } else if (o.j && o.j.code === 'already_subscribed') {
+          say('You’re already on the list.', true);
+        } else if (o.j && o.j.code === 'invalid_email') {
+          say('That email doesn’t look right.', false);
+        } else if (o.j && (o.j.code === 'captcha_failed' || o.j.code === 'captcha_required')) {
+          say('The check didn’t pass — please try again.', false);
+          if (window.turnstile && window.turnstile.reset) window.turnstile.reset();
+        } else {
+          say('Sorry — that didn’t work. Please try again.', false);
+          if (window.turnstile && window.turnstile.reset) window.turnstile.reset();
+        }
+      })
+      .catch(function () { say('Network error — please try again.', false); })
+      .then(function () { btn.disabled = false; });
+  });
+})();

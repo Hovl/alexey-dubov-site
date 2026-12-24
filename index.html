@@ -790,6 +790,31 @@
   </div>
 </section>
 
+<!-- ===== NEWSLETTER ===== -->
+<section class="newsletter" id="subscribe" aria-labelledby="subscribe-title">
+  <div class="container">
+    <span class="section-label">Newsletter</span>
+    <h2 class="section-title" id="subscribe-title">The BuildTech Update</h2>
+    <p class="section-desc">A short monthly note on what I’m seeing in construction tech. No spam, unsubscribe anytime.</p>
+    <form id="subscribe-form" novalidate>
+      <div class="nf-row">
+        <label class="visually-hidden" for="sub-email">Email address</label>
+        <input id="sub-email" name="email" type="email" inputmode="email" placeholder="you@company.com" autocomplete="email" required>
+        <label class="visually-hidden" for="sub-first">First name (optional)</label>
+        <input id="sub-first" name="first_name" type="text" placeholder="First name (optional)" autocomplete="given-name" maxlength="120">
+      </div>
+      <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="nf-hp">
+      <label class="nf-consent"><input type="checkbox" name="consent" required> Yes, email me the BuildTech Update</label>
+      <div class="cf-turnstile" data-sitekey="0x4AAAAAAG-9QSu6NAt44alx" data-theme="auto"></div>
+      <button type="submit" class="nf-submit">Subscribe</button>
+      <p class="form-msg" id="subscribe-msg" role="status" aria-live="polite"></p>
+    </form>
+    <noscript><p class="form-msg">Subscribing needs JavaScript — email me at <a href="mailto:alexey@buildtech.vc">alexey@buildtech.vc</a> and I’ll add you.</p></noscript>
+  </div>
+</section>
+<!-- Cloudflare Turnstile loader -->
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+
 <!-- ===== CONTACT ===== -->
 <section class="contact" id="contact" aria-labelledby="contact-title">
   <div class="container">
