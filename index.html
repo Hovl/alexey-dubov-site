@@ -798,10 +798,16 @@
     <p class="section-desc">A short monthly note on what I’m seeing in construction tech. No spam, unsubscribe anytime.</p>
     <form id="subscribe-form" novalidate>
       <div class="nf-row">
-        <label class="visually-hidden" for="sub-email">Email address</label>
-        <input id="sub-email" name="email" type="email" inputmode="email" placeholder="you@company.com" autocomplete="email" required>
-        <label class="visually-hidden" for="sub-first">First name (optional)</label>
-        <input id="sub-first" name="first_name" type="text" placeholder="First name (optional)" autocomplete="given-name" maxlength="120">
+        <div class="nf-field">
+          <label for="sub-name">Full name <span aria-hidden="true">*</span><span class="visually-hidden"> (required)</span></label>
+          <input id="sub-name" name="full_name" type="text" placeholder="Jane Doe" autocomplete="name" maxlength="120" required aria-describedby="sub-name-error">
+          <p class="nf-error" id="sub-name-error" hidden></p>
+        </div>
+        <div class="nf-field">
+          <label for="sub-email">Email <span aria-hidden="true">*</span><span class="visually-hidden"> (required)</span></label>
+          <input id="sub-email" name="email" type="email" inputmode="email" placeholder="you@company.com" autocomplete="email" required aria-describedby="sub-email-error">
+          <p class="nf-error" id="sub-email-error" hidden></p>
+        </div>
       </div>
       <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="nf-hp">
       <label class="nf-consent"><input type="checkbox" name="consent" required> Yes, email me the BuildTech Update</label>

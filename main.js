@@ -148,6 +148,10 @@
   if (!form) return;
   var msg = document.getElementById('subscribe-msg');
   var btn = form.querySelector('.nf-submit');
+  var nameInput = form.elements['full_name'];
+  var emailInput = form.elements['email'];
+  var nameErr = document.getElementById('sub-name-error');
+  var emailErr = document.getElementById('sub-email-error');
   var ENDPOINT = 'https://dubov-us-subscribe.alexey-a63.workers.dev/subscribe';
 
   function say(text, ok) {
@@ -156,17 +160,53 @@
     msg.className = 'form-msg ' + (ok ? 'ok' : 'err');
   }
   function validEmail(v) { return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v); }
+  function fullNameOk(v) { return v.replace(/\s+/g, ' ').trim().length >= 2; }
+
+  function fieldError(input, el, text) {
+    if (!input || !el) return;
+    if (text) {
+      el.textContent = text;
+      el.hidden = false;
+      el.setAttribute('role', 'alert');
+      input.setAttribute('aria-invalid', 'true');
+    } else {
+      el.textContent = '';
+      el.hidden = true;
+      el.removeAttribute('role');
+      input.removeAttribute('aria-invalid');
+    }
+  }
+  function clearErrors() {
+    fieldError(nameInput, nameErr, '');
+    fieldError(emailInput, emailErr, '');
+  }
+
+  // Clear a field's error as soon as the person starts fixing it
+  if (nameInput) nameInput.addEventListener('input', function () { fieldError(nameInput, nameErr, ''); });
+  if (emailInput) emailInput.addEventListener('input', function () { fieldError(emailInput, emailErr, ''); });
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
+    clearErrors();
+    var fullName = nameInput ? (nameInput.value || '').replace(/\s+/g, ' ').trim() : '';
     var email = (form.email.value || '').trim();
-    var first = (form.first_name.value || '').trim();
     var consent = form.consent.checked;
     var hp = form.website.value;
     var tsEl = form.querySelector('[name="cf-turnstile-response"]');
     var token = tsEl ? tsEl.value : '';
 
-    if (!validEmail(email)) { say('Please enter a valid email address.', false); return; }
+    if (!fullNameOk(fullName)) {
+      fieldError(nameInput, nameErr, 'Please enter your full name.');
+      say('Please enter your full name.', false);
+      if (nameInput) nameInput.focus();
+      return;
+    }
+    if (!validEmail(email)) {
+      fieldError(emailInput, emailErr, 'Please enter a valid email address.');
+      say('Please enter a valid email address.', false);
+      emailInput.focus();
+      return;
+    }
     if (!consent) { say('Please tick the consent box.', false); return; }
     if (!token) { say('Please complete the quick check above.', false); return; }
 
@@ -175,18 +215,25 @@
     fetch(ENDPOINT, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ email: email, first_name: first, consent: consent, website: hp, 'cf-turnstile-response': token })
+      body: JSON.stringify({ email: email, full_name: fullName, consent: consent, website: hp, 'cf-turnstile-response': token })
     })
       .then(function (r) { return r.json().then(function (j) { return { s: r.status, j: j }; }); })
       .then(function (o) {
         if (o.j && o.j.ok) {
-          say('You’re on the list — thank you!', true);
+          say('You’re on the list. Thank you! I just sent you a short note by email.', true);
           form.reset();
+          clearErrors();
           if (window.turnstile && window.turnstile.reset) window.turnstile.reset();
         } else if (o.j && o.j.code === 'already_subscribed') {
           say('You’re already on the list.', true);
+        } else if (o.j && o.j.code === 'invalid_name') {
+          fieldError(nameInput, nameErr, 'Please enter your full name.');
+          say('Please enter your full name.', false);
+          if (nameInput) nameInput.focus();
         } else if (o.j && o.j.code === 'invalid_email') {
+          fieldError(emailInput, emailErr, 'That email doesn’t look right.');
           say('That email doesn’t look right.', false);
+          emailInput.focus();
         } else if (o.j && (o.j.code === 'captcha_failed' || o.j.code === 'captcha_required')) {
           say('The check didn’t pass — please try again.', false);
           if (window.turnstile && window.turnstile.reset) window.turnstile.reset();

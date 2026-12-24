@@ -666,9 +666,13 @@ div.portfolio-card:hover { transform: none; box-shadow: none; border-color: var(
   max-width: 34rem; margin: 2rem auto 0;
 }
 .nf-row { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; width: 100%; }
+.nf-field { flex: 1 1 12rem; min-width: 0; display: flex; flex-direction: column; gap: 0.35rem; text-align: left; }
+.nf-field label { font-family: 'Outfit', sans-serif; font-weight: 400; font-size: 0.9rem; color: var(--text-soft); }
+.nf-error { margin: 0; font-family: 'Outfit', sans-serif; font-weight: 400; font-size: 0.85rem; color: #b42318; }
+[data-theme="dark"] .nf-error { color: #f87171; }
 #subscribe-form input[type="email"],
 #subscribe-form input[type="text"]:not(.nf-hp) {
-  flex: 1 1 12rem; min-width: 0;
+  width: 100%; min-width: 0;
   padding: 0.85rem 1.1rem; font-family: 'Outfit', sans-serif; font-size: 1rem; font-weight: 300;
   color: var(--text); background: var(--surface); border: 1px solid var(--border);
   border-radius: 0.75rem; transition: border-color 0.2s var(--ease), box-shadow 0.2s var(--ease);
@@ -678,6 +682,8 @@ div.portfolio-card:hover { transform: none; box-shadow: none; border-color: var(
   outline: none; border-color: var(--primary-blue);
   box-shadow: 0 0 0 3px var(--chip-bg);
 }
+#subscribe-form input[aria-invalid="true"] { border-color: #b42318; box-shadow: 0 0 0 3px rgba(180, 35, 24, 0.12); }
+[data-theme="dark"] #subscribe-form input[aria-invalid="true"] { border-color: #f87171; box-shadow: 0 0 0 3px rgba(248, 113, 113, 0.15); }
 .nf-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .nf-consent {
   display: flex; align-items: center; gap: 0.6rem; font-family: 'Outfit', sans-serif;
@@ -702,7 +708,7 @@ div.portfolio-card:hover { transform: none; box-shadow: none; border-color: var(
 }
 @media (max-width: 560px) {
   .nf-row { flex-direction: column; }
-  #subscribe-form input[type="email"], #subscribe-form input[type="text"]:not(.nf-hp) { flex-basis: auto; width: 100%; }
+  .nf-field { flex-basis: auto; }
   .nf-submit { width: 100%; }
 }
 
